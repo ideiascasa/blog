@@ -1,5 +1,5 @@
 {
-  "updated_at": "America/Sao Paulo - 03/12/2026 14:03",
+  "updated_at": "America/Sao Paulo - 04/12/2026 00:41",
   "source": "benchlm",
   "task_type": "coding",
   "min_coding_index": 40.0,
@@ -25,33 +25,33 @@
       "model": "DeepSeek V4.1 Flash 1017",
       "creator": "DeepSeek",
       "model_id": "deepseek-v4-1-flash",
-      "coding_index": "76.5",
+      "coding_index": "77.6",
       "evidence_status": "supported",
       "price": "1.500",
-      "gasto_por_coding": "0.020",
-      "eficiencia": "69.000"
+      "gasto_por_coding": "0.019",
+      "eficiencia": "70.100"
     },
     {
       "rank": 3,
       "model": "Claude Haiku 5.5",
       "creator": "Anthropic",
       "model_id": "claude-haiku-5-5",
-      "coding_index": "68.5",
+      "coding_index": "68.6",
       "evidence_status": "supported",
       "price": "0.600",
       "gasto_por_coding": "0.009",
-      "eficiencia": "65.500"
+      "eficiencia": "65.600"
     },
     {
       "rank": 4,
       "model": "MiMo-V2.6-Flash",
       "creator": "Xiaomi",
       "model_id": "mimo-v2-6-flash",
-      "coding_index": "66.5",
+      "coding_index": "66.4",
       "evidence_status": "estimated",
       "price": "0.420",
       "gasto_por_coding": "0.006",
-      "eficiencia": "64.400"
+      "eficiencia": "64.300"
     },
     {
       "rank": 5,
@@ -91,11 +91,11 @@
       "model": "GLM-5.3-Flash",
       "creator": "Z.AI",
       "model_id": "glm-5-3-flash",
-      "coding_index": "61.4",
+      "coding_index": "61.3",
       "evidence_status": "supported",
       "price": "0.650",
       "gasto_por_coding": "0.011",
-      "eficiencia": "58.150"
+      "eficiencia": "58.050"
     },
     {
       "rank": 9,
@@ -124,11 +124,11 @@
       "model": "Qwen3.8-Flash-Next",
       "creator": "Alibaba",
       "model_id": "qwen3-8-flash-next",
-      "coding_index": "59.2",
+      "coding_index": "59.1",
       "evidence_status": "estimated",
       "price": "0.620",
       "gasto_por_coding": "0.010",
-      "eficiencia": "56.100"
+      "eficiencia": "56.000"
     },
     {
       "rank": 12,
@@ -179,11 +179,11 @@
       "model": "Mistral Large 4",
       "creator": "Mistral",
       "model_id": "mistral-large-4",
-      "coding_index": "63.6",
+      "coding_index": "63.7",
       "evidence_status": "supported",
       "price": "2.800",
       "gasto_por_coding": "0.044",
-      "eficiencia": "49.600"
+      "eficiencia": "49.700"
     },
     {
       "rank": 17,
@@ -300,11 +300,11 @@
       "model": "Qwen4 Max",
       "creator": "Alibaba",
       "model_id": "qwen4-max",
-      "coding_index": "72.6",
+      "coding_index": "72.7",
       "evidence_status": "supported",
       "price": "6.000",
       "gasto_por_coding": "0.083",
-      "eficiencia": "42.600"
+      "eficiencia": "42.700"
     },
     {
       "rank": 28,
@@ -344,22 +344,22 @@
       "model": "Step 3.7 Flash",
       "creator": "StepFun",
       "model_id": "step-3-7-flash",
-      "coding_index": "45.4",
+      "coding_index": "45.3",
       "evidence_status": "estimated",
       "price": "1.350",
       "gasto_por_coding": "0.030",
-      "eficiencia": "38.650"
+      "eficiencia": "38.550"
     },
     {
       "rank": 32,
       "model": "Qwen3.8-27B",
       "creator": "Alibaba",
       "model_id": "qwen3-8-27b",
-      "coding_index": "55.0",
+      "coding_index": "54.8",
       "evidence_status": "supported",
       "price": "3.500",
       "gasto_por_coding": "0.064",
-      "eficiencia": "37.500"
+      "eficiencia": "37.300"
     },
     {
       "rank": 33,
@@ -443,22 +443,22 @@
       "model": "GLM-5.3",
       "creator": "Z.AI",
       "model_id": "glm-5-3",
-      "coding_index": "63.1",
+      "coding_index": "63.0",
       "evidence_status": "supported",
       "price": "5.800",
       "gasto_por_coding": "0.092",
-      "eficiencia": "34.100"
+      "eficiencia": "34.000"
     },
     {
       "rank": 41,
       "model": "DeepSeek V4 Pro",
       "creator": "DeepSeek",
       "model_id": "deepseek-v4-pro",
-      "coding_index": "60.2",
+      "coding_index": "60.1",
       "evidence_status": "supported",
       "price": "5.280",
       "gasto_por_coding": "0.088",
-      "eficiencia": "33.800"
+      "eficiencia": "33.700"
     },
     {
       "rank": 42,
@@ -542,11 +542,11 @@
       "model": "Qwen3.6 Plus",
       "creator": "Alibaba",
       "model_id": "qwen3-6-plus",
-      "coding_index": "48.2",
+      "coding_index": "48.1",
       "evidence_status": "supported",
       "price": "3.500",
       "gasto_por_coding": "0.073",
-      "eficiencia": "30.700"
+      "eficiencia": "30.600"
     },
     {
       "rank": 50,
@@ -608,22 +608,22 @@
       "model": "Qwen3.8 Max",
       "creator": "Alibaba",
       "model_id": "qwen3-8-max",
-      "coding_index": "67.6",
+      "coding_index": "67.5",
       "evidence_status": "supported",
       "price": "8.000",
-      "gasto_por_coding": "0.118",
-      "eficiencia": "27.600"
+      "gasto_por_coding": "0.119",
+      "eficiencia": "27.500"
     },
     {
       "rank": 56,
       "model": "Grok 4.6",
       "creator": "xAI",
       "model_id": "grok-4-6",
-      "coding_index": "67.4",
+      "coding_index": "67.3",
       "evidence_status": "supported",
       "price": "8.000",
       "gasto_por_coding": "0.119",
-      "eficiencia": "27.400"
+      "eficiencia": "27.300"
     },
     {
       "rank": 57,
@@ -641,11 +641,11 @@
       "model": "Claude Sonnet 5.5",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-5-5",
-      "coding_index": "86.4",
+      "coding_index": "86.3",
       "evidence_status": "supported",
       "price": "12.000",
       "gasto_por_coding": "0.139",
-      "eficiencia": "26.400"
+      "eficiencia": "26.300"
     },
     {
       "rank": 59,
@@ -696,11 +696,11 @@
       "model": "Grok 4.3",
       "creator": "xAI",
       "model_id": "grok-4-3",
-      "coding_index": "42.6",
+      "coding_index": "42.7",
       "evidence_status": "supported",
       "price": "3.750",
       "gasto_por_coding": "0.088",
-      "eficiencia": "23.850"
+      "eficiencia": "23.950"
     },
     {
       "rank": 64,
@@ -718,11 +718,11 @@
       "model": "Qwen3.6-27B",
       "creator": "Alibaba",
       "model_id": "qwen3-6-27b",
-      "coding_index": "43.9",
+      "coding_index": "43.8",
       "evidence_status": "estimated",
       "price": "4.200",
       "gasto_por_coding": "0.096",
-      "eficiencia": "22.900"
+      "eficiencia": "22.800"
     },
     {
       "rank": 66,
@@ -795,11 +795,11 @@
       "model": "Inkling",
       "creator": "Thinking Machines Lab",
       "model_id": "inkling",
-      "coding_index": "42.0",
+      "coding_index": "41.9",
       "evidence_status": "supported",
       "price": "5.050",
-      "gasto_por_coding": "0.120",
-      "eficiencia": "16.750"
+      "gasto_por_coding": "0.121",
+      "eficiencia": "16.650"
     },
     {
       "rank": 73,
@@ -817,22 +817,22 @@
       "model": "Kimi K3.1 Pro",
       "creator": "Moonshot AI",
       "model_id": "kimi-3-1-pro",
-      "coding_index": "73.2",
+      "coding_index": "73.0",
       "evidence_status": "supported",
       "price": "12.000",
       "gasto_por_coding": "0.164",
-      "eficiencia": "13.200"
+      "eficiencia": "13.000"
     },
     {
       "rank": 75,
       "model": "Qwen3.7 Max",
       "creator": "Alibaba",
       "model_id": "qwen3-7-max",
-      "coding_index": "56.6",
+      "coding_index": "56.5",
       "evidence_status": "supported",
       "price": "10.000",
       "gasto_por_coding": "0.177",
-      "eficiencia": "6.600"
+      "eficiencia": "6.500"
     },
     {
       "rank": 76,
@@ -850,11 +850,11 @@
       "model": "Claude Sonnet 5",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-5",
-      "coding_index": "62.8",
+      "coding_index": "62.7",
       "evidence_status": "supported",
       "price": "12.000",
       "gasto_por_coding": "0.191",
-      "eficiencia": "2.800"
+      "eficiencia": "2.700"
     },
     {
       "rank": 78,
@@ -872,22 +872,22 @@
       "model": "Gemini 4 Neon",
       "creator": "Google",
       "model_id": "gemini-4-neon",
-      "coding_index": "91.0",
+      "coding_index": "91.6",
       "evidence_status": "supported",
       "price": "18.000",
-      "gasto_por_coding": "0.198",
-      "eficiencia": "1.000"
+      "gasto_por_coding": "0.197",
+      "eficiencia": "1.600"
     },
     {
       "rank": 80,
       "model": "Mistral Large 2",
       "creator": "Mistral",
       "model_id": "mistral-large-2",
-      "coding_index": "40.1",
+      "coding_index": "40.0",
       "evidence_status": "supported",
       "price": "8.000",
       "gasto_por_coding": "0.200",
-      "eficiencia": "0.100"
+      "eficiencia": "0.000"
     },
     {
       "rank": 81,
@@ -1004,11 +1004,11 @@
       "model": "Kimi K3",
       "creator": "Moonshot AI",
       "model_id": "kimi-3",
-      "coding_index": "64.8",
+      "coding_index": "64.7",
       "evidence_status": "supported",
       "price": "18.000",
       "gasto_por_coding": "0.278",
-      "eficiencia": "-25.200"
+      "eficiencia": "-25.300"
     },
     {
       "rank": 92,
@@ -1048,11 +1048,11 @@
       "model": "GPT-5.2-Codex",
       "creator": "OpenAI",
       "model_id": "gpt-5-2-codex",
-      "coding_index": "44.8",
+      "coding_index": "44.7",
       "evidence_status": "supported",
       "price": "15.750",
       "gasto_por_coding": "0.352",
-      "eficiencia": "-33.950"
+      "eficiencia": "-34.050"
     },
     {
       "rank": 96,
@@ -1070,11 +1070,11 @@
       "model": "Gemini 4 Argon",
       "creator": "Google",
       "model_id": "gemini-4-argon",
-      "coding_index": "78.9",
+      "coding_index": "78.8",
       "evidence_status": "supported",
       "price": "24.000",
-      "gasto_por_coding": "0.304",
-      "eficiencia": "-41.100"
+      "gasto_por_coding": "0.305",
+      "eficiencia": "-41.200"
     },
     {
       "rank": 98,
@@ -1114,11 +1114,11 @@
       "model": "Muse Wonder",
       "creator": "Meta",
       "model_id": "muse-wonder",
-      "coding_index": "73.2",
+      "coding_index": "73.1",
       "evidence_status": "supported",
       "price": "24.000",
       "gasto_por_coding": "0.328",
-      "eficiencia": "-46.800"
+      "eficiencia": "-46.900"
     },
     {
       "rank": 102,
@@ -1136,11 +1136,11 @@
       "model": "Claude Opus 5",
       "creator": "Anthropic",
       "model_id": "claude-opus-5",
-      "coding_index": "77.1",
+      "coding_index": "77.2",
       "evidence_status": "supported",
       "price": "30.000",
       "gasto_por_coding": "0.389",
-      "eficiencia": "-72.900"
+      "eficiencia": "-72.800"
     },
     {
       "rank": 104,
@@ -1235,11 +1235,11 @@
       "model": "Claude Fable 5.2",
       "creator": "Anthropic",
       "model_id": "claude-fable-5-2",
-      "coding_index": "92.3",
+      "coding_index": "92.2",
       "evidence_status": "supported",
       "price": "48.000",
-      "gasto_por_coding": "0.520",
-      "eficiencia": "-147.700"
+      "gasto_por_coding": "0.521",
+      "eficiencia": "-147.800"
     },
     {
       "rank": 113,
@@ -1257,11 +1257,11 @@
       "model": "GPT-6 Astra",
       "creator": "OpenAI",
       "model_id": "gpt-6-astra",
-      "coding_index": "82.1",
+      "coding_index": "82.0",
       "evidence_status": "supported",
       "price": "60.000",
-      "gasto_por_coding": "0.731",
-      "eficiencia": "-217.900"
+      "gasto_por_coding": "0.732",
+      "eficiencia": "-218.000"
     },
     {
       "rank": 115,
@@ -1279,11 +1279,11 @@
       "model": "Claude Fable 5",
       "creator": "Anthropic",
       "model_id": "claude-fable-5",
-      "coding_index": "77.9",
+      "coding_index": "77.8",
       "evidence_status": "supported",
       "price": "60.000",
-      "gasto_por_coding": "0.770",
-      "eficiencia": "-222.100"
+      "gasto_por_coding": "0.771",
+      "eficiencia": "-222.200"
     },
     {
       "rank": 117,
