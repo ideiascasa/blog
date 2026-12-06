@@ -1,9 +1,9 @@
-updated_at: America/Sao Paulo - 05/12/2026 19:10
+updated_at: America/Sao Paulo - 06/12/2026 08:03
 source: benchlm
 task_type: coding
 min_coding_index: 40.0
 points_per_dollar: 5
-as_of: '2026-12-04'
+as_of: '2026-12-06'
 methodology_version: bench-align-v6.0-2026-11-19
 citation: Data from BenchLM.ai (benchlm.ai/coding), CC BY-NC 4.0.
 source_url: https://benchlm.ai/coding
@@ -27,6 +27,15 @@ items:
   gasto_por_coding: '0.009'
   eficiencia: '65.600'
 - rank: 3
+  model: Amazon Ergo
+  creator: Amazon
+  model_id: amazon-ergo
+  coding_index: '79.0'
+  evidence_status: estimated
+  price: '4.000'
+  gasto_por_coding: '0.051'
+  eficiencia: '59.000'
+- rank: 4
   model: Composer 2.5
   creator: Cursor
   model_id: composer-2-5
@@ -35,7 +44,7 @@ items:
   price: '3.000'
   gasto_por_coding: '0.060'
   eficiencia: '35.100'
-- rank: 4
+- rank: 5
   model: Composer 2
   creator: Cursor
   model_id: composer-2
@@ -44,7 +53,7 @@ items:
   price: '3.000'
   gasto_por_coding: '0.061'
   eficiencia: '34.300'
-- rank: 5
+- rank: 6
   model: DeepSeek V4 Pro
   creator: DeepSeek
   model_id: deepseek-v4-pro
@@ -53,7 +62,7 @@ items:
   price: '5.280'
   gasto_por_coding: '0.088'
   eficiencia: '33.700'
-- rank: 6
+- rank: 7
   model: Claude Sonnet 5.5
   creator: Anthropic
   model_id: claude-sonnet-5-5
@@ -62,7 +71,7 @@ items:
   price: '12.000'
   gasto_por_coding: '0.139'
   eficiencia: '26.300'
-- rank: 7
+- rank: 8
   model: Composer 2 Fast
   creator: Cursor
   model_id: composer-2-fast
@@ -71,7 +80,7 @@ items:
   price: '9.000'
   gasto_por_coding: '0.136'
   eficiencia: '21.400'
-- rank: 8
+- rank: 9
   model: Claude Sonnet 5
   creator: Anthropic
   model_id: claude-sonnet-5
@@ -80,7 +89,7 @@ items:
   price: '12.000'
   gasto_por_coding: '0.191'
   eficiencia: '2.700'
-- rank: 9
+- rank: 10
   model: Claude Opus 5.5
   creator: Anthropic
   model_id: claude-opus-5-5
@@ -89,7 +98,7 @@ items:
   price: '24.000'
   gasto_por_coding: '0.272'
   eficiencia: '-31.900'
-- rank: 10
+- rank: 11
   model: Claude Sonnet 4.6
   creator: Anthropic
   model_id: claude-sonnet-4-6
@@ -98,15 +107,6 @@ items:
   price: '18.000'
   gasto_por_coding: '0.344'
   eficiencia: '-37.600'
-- rank: 11
-  model: Claude Sonnet 4.5
-  creator: Anthropic
-  model_id: claude-sonnet-4-5
-  coding_index: '46.1'
-  evidence_status: supported
-  price: '18.000'
-  gasto_por_coding: '0.390'
-  eficiencia: '-43.900'
 - rank: 12
   model: Claude Opus 5
   creator: Anthropic
