@@ -63,7 +63,7 @@ Se a tese estiver certa, o gargalo dos próximos anos não será dar inteligênc
 
 > **Fontes:** [EIN Presswire](https://www.einpresswire.com/article/961413931/nearhuman-launches-mdp-so-ai-agents-can-operate-connected-hardware) (release *Nearhuman Launches MDP So AI Agents Can Operate Connected Hardware*, 10 dez 2026; reproduz o comunicado distribuído pela GlobeNewswire em 9 dez 2026), [página oficial do MDP](https://nearhuman.co/mdp) e [site da Nearhuman](https://nearhuman.co/) (acesso em 10 dez 2026), [Nearhuman — pre-seed de 350 mil libras](https://nearhuman.co/blogs/nearhuman-raises-350000-pre-seed) (6 out 2026), [UWE Bristol](https://www.uwe.ac.uk/news/nearhuman) (22 out 2026), [Cybersecurity Database — ataques a refrigeração na Europa (2026)](https://www.cybersecuritydatabase.org/en/reports/supermarket-attacks) (dados até 30 nov 2026), [Reuters](https://www.reuters.com/business/european-retailers-hit-by-supermarket-fridge-hack-2026-11-02) (2 nov 2026), [Electronic Times](https://en.etnews.com/20260901200002) (1 set 2026), [The Verge](https://on.theverge.com/tech/958008/matter-unify-conference-csa-apple-google-amazon-samsung-smart-home-interoperability) (27 jun 2026) e [Google Home Developers](https://developers.home.google.com/mcp) (acesso em 10 dez 2026).
 >
-> **Imagem:** *MDP — Model to Device Protocol*, ilustração oficial de divulgação da [Nearhuman](https://nearhuman.co/mdp), via [nearhuman.co](https://nearhuman.co/mdp), © Nearhuman Ltd, uso editorial.
+> **Imagem:** *MDP — Safe AI*, arte oficial do filme de lançamento da [Nearhuman](https://nearhuman.co/mdp), via [YouTube](https://youtu.be/_AYCg0zigcs), © Nearhuman Ltd, uso editorial.
 
 ---
 
