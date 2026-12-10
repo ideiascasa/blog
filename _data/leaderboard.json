@@ -1,10 +1,10 @@
 {
-  "updated_at": "America/Sao Paulo - 09/12/2026 12:40",
+  "updated_at": "America/Sao Paulo - 10/12/2026 02:31",
   "source": "benchlm",
   "task_type": "coding",
   "min_coding_index": 40.0,
   "points_per_dollar": 5,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "methodology_version": "bench-align-v6.0-2026-11-19",
   "citation": "Data from BenchLM.ai (benchlm.ai/coding), CC BY-NC 4.0.",
   "source_url": "https://benchlm.ai/coding",
@@ -36,22 +36,22 @@
       "model": "Amazon Ergo",
       "creator": "Amazon",
       "model_id": "amazon-ergo",
-      "coding_index": "79.4",
-      "evidence_status": "estimated",
+      "coding_index": "79.0",
+      "evidence_status": "supported",
       "price": "4.000",
-      "gasto_por_coding": "0.050",
-      "eficiencia": "59.400"
+      "gasto_por_coding": "0.051",
+      "eficiencia": "59.000"
     },
     {
       "rank": 4,
       "model": "Composer 2.5",
       "creator": "Cursor",
       "model_id": "composer-2-5",
-      "coding_index": "50.0",
+      "coding_index": "50.2",
       "evidence_status": "supported",
       "price": "3.000",
       "gasto_por_coding": "0.060",
-      "eficiencia": "35.000"
+      "eficiencia": "35.200"
     },
     {
       "rank": 5,
@@ -80,22 +80,22 @@
       "model": "Claude Sonnet 5.5",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-5-5",
-      "coding_index": "86.0",
+      "coding_index": "85.9",
       "evidence_status": "supported",
       "price": "12.000",
       "gasto_por_coding": "0.140",
-      "eficiencia": "26.000"
+      "eficiencia": "25.900"
     },
     {
       "rank": 8,
       "model": "Composer 2 Fast",
       "creator": "Cursor",
       "model_id": "composer-2-fast",
-      "coding_index": "66.3",
+      "coding_index": "66.4",
       "evidence_status": "estimated",
       "price": "9.000",
       "gasto_por_coding": "0.136",
-      "eficiencia": "21.300"
+      "eficiencia": "21.400"
     },
     {
       "rank": 9,
@@ -124,11 +124,11 @@
       "model": "Claude Sonnet 4.6",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-4-6",
-      "coding_index": "52.3",
+      "coding_index": "52.2",
       "evidence_status": "supported",
       "price": "18.000",
-      "gasto_por_coding": "0.344",
-      "eficiencia": "-37.700"
+      "gasto_por_coding": "0.345",
+      "eficiencia": "-37.800"
     },
     {
       "rank": 12,
