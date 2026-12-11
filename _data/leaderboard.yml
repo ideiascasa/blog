@@ -1,9 +1,9 @@
-updated_at: America/Sao Paulo - 10/12/2026 14:25
+updated_at: America/Sao Paulo - 11/12/2026 04:28
 source: benchlm
 task_type: coding
 min_coding_index: 40.0
 points_per_dollar: 5
-as_of: '2026-12-10'
+as_of: '2026-12-11'
 methodology_version: bench-align-v6.0-2026-11-19
 citation: Data from BenchLM.ai (benchlm.ai/coding), CC BY-NC 4.0.
 source_url: https://benchlm.ai/coding
