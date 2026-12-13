@@ -1,10 +1,10 @@
 {
-  "updated_at": "America/Sao Paulo - 13/12/2026 02:50",
+  "updated_at": "America/Sao Paulo - 13/12/2026 13:47",
   "source": "benchlm",
   "task_type": "coding",
   "min_coding_index": 40.0,
   "points_per_dollar": 5,
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "methodology_version": "bench-align-v6.0-2026-11-19",
   "citation": "Data from BenchLM.ai (benchlm.ai/coding), CC BY-NC 4.0.",
   "source_url": "https://benchlm.ai/coding",
@@ -80,11 +80,11 @@
       "model": "Claude Sonnet 5.5",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-5-5",
-      "coding_index": "85.9",
+      "coding_index": "86.0",
       "evidence_status": "supported",
       "price": "12.000",
       "gasto_por_coding": "0.140",
-      "eficiencia": "25.900"
+      "eficiencia": "26.000"
     },
     {
       "rank": 8,
