@@ -1,16 +1,27 @@
 {
-  "updated_at": "America/Sao Paulo - 14/12/2026 02:27",
+  "updated_at": "America/Sao Paulo - 14/12/2026 15:07",
   "source": "benchlm",
   "task_type": "coding",
   "min_coding_index": 40.0,
   "points_per_dollar": 5,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "methodology_version": "bench-align-v6.0-2026-11-19",
   "citation": "Data from BenchLM.ai (benchlm.ai/coding), CC BY-NC 4.0.",
   "source_url": "https://benchlm.ai/coding",
   "items": [
     {
       "rank": 1,
+      "model": "DeepSeek V4.1 Flash 1214",
+      "creator": "DeepSeek",
+      "model_id": "deepseek-v4-1-flash-1214",
+      "coding_index": "86.2",
+      "evidence_status": "estimated",
+      "price": "1.500",
+      "gasto_por_coding": "0.017",
+      "eficiencia": "78.700"
+    },
+    {
+      "rank": 2,
       "model": "DeepSeek V4.1 Flash 1017",
       "creator": "DeepSeek",
       "model_id": "deepseek-v4-1-flash",
@@ -21,29 +32,29 @@
       "eficiencia": "71.200"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "model": "Claude Haiku 5.5",
       "creator": "Anthropic",
       "model_id": "claude-haiku-5-5",
-      "coding_index": "66.8",
+      "coding_index": "66.9",
       "evidence_status": "supported",
       "price": "0.600",
       "gasto_por_coding": "0.009",
-      "eficiencia": "63.800"
-    },
-    {
-      "rank": 3,
-      "model": "Amazon Ergo",
-      "creator": "Amazon",
-      "model_id": "amazon-ergo",
-      "coding_index": "79.0",
-      "evidence_status": "supported",
-      "price": "4.000",
-      "gasto_por_coding": "0.051",
-      "eficiencia": "59.000"
+      "eficiencia": "63.900"
     },
     {
       "rank": 4,
+      "model": "Amazon Ergo",
+      "creator": "Amazon",
+      "model_id": "amazon-ergo",
+      "coding_index": "78.8",
+      "evidence_status": "supported",
+      "price": "4.000",
+      "gasto_por_coding": "0.051",
+      "eficiencia": "58.800"
+    },
+    {
+      "rank": 5,
       "model": "Composer 2.5",
       "creator": "Cursor",
       "model_id": "composer-2-5",
@@ -54,7 +65,7 @@
       "eficiencia": "35.200"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "model": "Composer 2",
       "creator": "Cursor",
       "model_id": "composer-2",
@@ -65,40 +76,40 @@
       "eficiencia": "34.300"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "model": "DeepSeek V4 Pro",
       "creator": "DeepSeek",
       "model_id": "deepseek-v4-pro",
-      "coding_index": "57.5",
+      "coding_index": "57.6",
       "evidence_status": "supported",
       "price": "5.280",
       "gasto_por_coding": "0.092",
-      "eficiencia": "31.100"
-    },
-    {
-      "rank": 7,
-      "model": "Claude Sonnet 5.5",
-      "creator": "Anthropic",
-      "model_id": "claude-sonnet-5-5",
-      "coding_index": "86.0",
-      "evidence_status": "supported",
-      "price": "12.000",
-      "gasto_por_coding": "0.140",
-      "eficiencia": "26.000"
+      "eficiencia": "31.200"
     },
     {
       "rank": 8,
-      "model": "Composer 2 Fast",
-      "creator": "Cursor",
-      "model_id": "composer-2-fast",
-      "coding_index": "66.4",
-      "evidence_status": "estimated",
-      "price": "9.000",
-      "gasto_por_coding": "0.136",
-      "eficiencia": "21.400"
+      "model": "Claude Sonnet 5.5",
+      "creator": "Anthropic",
+      "model_id": "claude-sonnet-5-5",
+      "coding_index": "85.9",
+      "evidence_status": "supported",
+      "price": "12.000",
+      "gasto_por_coding": "0.140",
+      "eficiencia": "25.900"
     },
     {
       "rank": 9,
+      "model": "Composer 2 Fast",
+      "creator": "Cursor",
+      "model_id": "composer-2-fast",
+      "coding_index": "66.3",
+      "evidence_status": "estimated",
+      "price": "9.000",
+      "gasto_por_coding": "0.136",
+      "eficiencia": "21.300"
+    },
+    {
+      "rank": 10,
       "model": "Claude Sonnet 5",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-5",
@@ -109,7 +120,7 @@
       "eficiencia": "1.800"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "model": "Claude Opus 5.5",
       "creator": "Anthropic",
       "model_id": "claude-opus-5-5",
@@ -120,7 +131,7 @@
       "eficiencia": "-32.500"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "model": "Claude Sonnet 4.6",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-4-6",
@@ -131,7 +142,7 @@
       "eficiencia": "-37.800"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "model": "Claude Opus 5",
       "creator": "Anthropic",
       "model_id": "claude-opus-5",
@@ -142,7 +153,7 @@
       "eficiencia": "-73.600"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "model": "Claude Opus 4.8",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-8",
@@ -153,7 +164,7 @@
       "eficiencia": "-81.000"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "model": "Claude Opus 4.7",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-7",
@@ -164,7 +175,7 @@
       "eficiencia": "-85.200"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "model": "Claude Opus 4.6",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-6",
@@ -175,7 +186,7 @@
       "eficiencia": "-90.200"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "model": "Claude Opus 4.6 (Adaptive)",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-6-thinking",
@@ -186,7 +197,7 @@
       "eficiencia": "-90.200"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "model": "Claude Opus 4.5",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-5",
@@ -197,7 +208,7 @@
       "eficiencia": "-97.200"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "model": "Claude Opus 4.5 Thinking",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-5-thinking",
@@ -208,7 +219,7 @@
       "eficiencia": "-97.200"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "model": "Claude Fable 5.2",
       "creator": "Anthropic",
       "model_id": "claude-fable-5-2",
@@ -219,7 +230,7 @@
       "eficiencia": "-147.700"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "model": "Claude Fable 5.1",
       "creator": "Anthropic",
       "model_id": "claude-fable-5-1",
@@ -230,7 +241,7 @@
       "eficiencia": "-219.000"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "model": "Claude Fable 5",
       "creator": "Anthropic",
       "model_id": "claude-fable-5",
