@@ -1,10 +1,10 @@
 {
-  "updated_at": "America/Sao Paulo - 14/12/2026 15:07",
+  "updated_at": "America/Sao Paulo - 15/12/2026 08:52",
   "source": "benchlm",
   "task_type": "coding",
   "min_coding_index": 40.0,
   "points_per_dollar": 5,
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "methodology_version": "bench-align-v6.0-2026-11-19",
   "citation": "Data from BenchLM.ai (benchlm.ai/coding), CC BY-NC 4.0.",
   "source_url": "https://benchlm.ai/coding",
@@ -14,11 +14,11 @@
       "model": "DeepSeek V4.1 Flash 1214",
       "creator": "DeepSeek",
       "model_id": "deepseek-v4-1-flash-1214",
-      "coding_index": "86.2",
+      "coding_index": "86.1",
       "evidence_status": "estimated",
       "price": "1.500",
       "gasto_por_coding": "0.017",
-      "eficiencia": "78.700"
+      "eficiencia": "78.600"
     },
     {
       "rank": 2,
@@ -80,33 +80,33 @@
       "model": "DeepSeek V4 Pro",
       "creator": "DeepSeek",
       "model_id": "deepseek-v4-pro",
-      "coding_index": "57.6",
+      "coding_index": "57.8",
       "evidence_status": "supported",
       "price": "5.280",
-      "gasto_por_coding": "0.092",
-      "eficiencia": "31.200"
+      "gasto_por_coding": "0.091",
+      "eficiencia": "31.400"
     },
     {
       "rank": 8,
       "model": "Claude Sonnet 5.5",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-5-5",
-      "coding_index": "85.9",
+      "coding_index": "86.0",
       "evidence_status": "supported",
       "price": "12.000",
       "gasto_por_coding": "0.140",
-      "eficiencia": "25.900"
+      "eficiencia": "26.000"
     },
     {
       "rank": 9,
       "model": "Composer 2 Fast",
       "creator": "Cursor",
       "model_id": "composer-2-fast",
-      "coding_index": "66.3",
+      "coding_index": "66.4",
       "evidence_status": "estimated",
       "price": "9.000",
       "gasto_por_coding": "0.136",
-      "eficiencia": "21.300"
+      "eficiencia": "21.400"
     },
     {
       "rank": 10,
@@ -168,66 +168,66 @@
       "model": "Claude Opus 4.7",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-7",
-      "coding_index": "64.8",
+      "coding_index": "64.9",
       "evidence_status": "supported",
       "price": "30.000",
-      "gasto_por_coding": "0.463",
-      "eficiencia": "-85.200"
+      "gasto_por_coding": "0.462",
+      "eficiencia": "-85.100"
     },
     {
       "rank": 16,
       "model": "Claude Opus 4.6",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-6",
-      "coding_index": "59.8",
+      "coding_index": "59.9",
       "evidence_status": "supported",
       "price": "30.000",
-      "gasto_por_coding": "0.502",
-      "eficiencia": "-90.200"
+      "gasto_por_coding": "0.501",
+      "eficiencia": "-90.100"
     },
     {
       "rank": 17,
       "model": "Claude Opus 4.6 (Adaptive)",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-6-thinking",
-      "coding_index": "59.8",
+      "coding_index": "59.9",
       "evidence_status": "supported",
       "price": "30.000",
-      "gasto_por_coding": "0.502",
-      "eficiencia": "-90.200"
+      "gasto_por_coding": "0.501",
+      "eficiencia": "-90.100"
     },
     {
       "rank": 18,
       "model": "Claude Opus 4.5",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-5",
-      "coding_index": "52.8",
+      "coding_index": "52.9",
       "evidence_status": "supported",
       "price": "30.000",
-      "gasto_por_coding": "0.568",
-      "eficiencia": "-97.200"
+      "gasto_por_coding": "0.567",
+      "eficiencia": "-97.100"
     },
     {
       "rank": 19,
       "model": "Claude Opus 4.5 Thinking",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-5-thinking",
-      "coding_index": "52.8",
+      "coding_index": "52.9",
       "evidence_status": "supported",
       "price": "30.000",
-      "gasto_por_coding": "0.568",
-      "eficiencia": "-97.200"
+      "gasto_por_coding": "0.567",
+      "eficiencia": "-97.100"
     },
     {
       "rank": 20,
       "model": "Claude Fable 5.2",
       "creator": "Anthropic",
       "model_id": "claude-fable-5-2",
-      "coding_index": "92.3",
+      "coding_index": "92.4",
       "evidence_status": "supported",
       "price": "48.000",
-      "gasto_por_coding": "0.520",
-      "eficiencia": "-147.700"
+      "gasto_por_coding": "0.519",
+      "eficiencia": "-147.600"
     },
     {
       "rank": 21,
@@ -245,11 +245,11 @@
       "model": "Claude Fable 5",
       "creator": "Anthropic",
       "model_id": "claude-fable-5",
-      "coding_index": "77.8",
+      "coding_index": "77.9",
       "evidence_status": "supported",
       "price": "60.000",
-      "gasto_por_coding": "0.771",
-      "eficiencia": "-222.200"
+      "gasto_por_coding": "0.770",
+      "eficiencia": "-222.100"
     }
   ]
 }
