@@ -1,9 +1,9 @@
-updated_at: America/Sao Paulo - 16/12/2026 04:18
+updated_at: America/Sao Paulo - 16/12/2026 10:49
 source: benchlm
 task_type: coding
 min_coding_index: 40.0
 points_per_dollar: 5
-as_of: '2026-12-15'
+as_of: '2026-12-16'
 methodology_version: bench-align-v6.0-2026-11-19
 citation: Data from BenchLM.ai (benchlm.ai/coding), CC BY-NC 4.0.
 source_url: https://benchlm.ai/coding
@@ -12,11 +12,11 @@ items:
   model: DeepSeek V4.1 Flash 1214
   creator: DeepSeek
   model_id: deepseek-v4-1-flash-1214
-  coding_index: '86.1'
+  coding_index: '85.9'
   evidence_status: estimated
   price: '1.500'
   gasto_por_coding: '0.017'
-  eficiencia: '78.600'
+  eficiencia: '78.400'
 - rank: 2
   model: DeepSeek V4.1 Flash 1017
   creator: DeepSeek
@@ -84,38 +84,38 @@ items:
   model: Composer 2 Fast
   creator: Cursor
   model_id: composer-2-fast
-  coding_index: '66.4'
+  coding_index: '66.3'
   evidence_status: estimated
   price: '9.000'
   gasto_por_coding: '0.136'
-  eficiencia: '21.400'
+  eficiencia: '21.300'
 - rank: 10
   model: Claude Sonnet 5
   creator: Anthropic
   model_id: claude-sonnet-5
-  coding_index: '61.8'
+  coding_index: '61.9'
   evidence_status: supported
   price: '12.000'
   gasto_por_coding: '0.194'
-  eficiencia: '1.800'
+  eficiencia: '1.900'
 - rank: 11
   model: Claude Opus 5.5
   creator: Anthropic
   model_id: claude-opus-5-5
-  coding_index: '87.5'
+  coding_index: '87.6'
   evidence_status: supported
   price: '24.000'
   gasto_por_coding: '0.274'
-  eficiencia: '-32.500'
+  eficiencia: '-32.400'
 - rank: 12
   model: Claude Sonnet 4.6
   creator: Anthropic
   model_id: claude-sonnet-4-6
-  coding_index: '52.2'
+  coding_index: '52.3'
   evidence_status: supported
   price: '18.000'
-  gasto_por_coding: '0.345'
-  eficiencia: '-37.800'
+  gasto_por_coding: '0.344'
+  eficiencia: '-37.700'
 - rank: 13
   model: Claude Opus 5
   creator: Anthropic
@@ -129,11 +129,11 @@ items:
   model: Claude Opus 4.8
   creator: Anthropic
   model_id: claude-opus-4-8
-  coding_index: '69.0'
+  coding_index: '69.1'
   evidence_status: supported
   price: '30.000'
-  gasto_por_coding: '0.435'
-  eficiencia: '-81.000'
+  gasto_por_coding: '0.434'
+  eficiencia: '-80.900'
 - rank: 15
   model: Claude Opus 4.7
   creator: Anthropic
@@ -192,11 +192,11 @@ items:
   model: Claude Fable 5.1
   creator: Anthropic
   model_id: claude-fable-5-1
-  coding_index: '81.0'
+  coding_index: '81.1'
   evidence_status: supported
   price: '60.000'
-  gasto_por_coding: '0.741'
-  eficiencia: '-219.000'
+  gasto_por_coding: '0.740'
+  eficiencia: '-218.900'
 - rank: 22
   model: Claude Fable 5
   creator: Anthropic
