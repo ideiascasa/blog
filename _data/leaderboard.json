@@ -1,10 +1,10 @@
 {
-  "updated_at": "America/Sao Paulo - 17/12/2026 16:32",
+  "updated_at": "America/Sao Paulo - 19/12/2026 21:30",
   "source": "benchlm",
   "task_type": "coding",
   "min_coding_index": 40.0,
   "points_per_dollar": 5,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-19",
   "methodology_version": "bench-align-v6.0-2026-11-19",
   "citation": "Data from BenchLM.ai (benchlm.ai/coding), CC BY-NC 4.0.",
   "source_url": "https://benchlm.ai/coding",
@@ -47,11 +47,11 @@
       "model": "Amazon Ergo",
       "creator": "Amazon",
       "model_id": "amazon-ergo",
-      "coding_index": "78.8",
+      "coding_index": "78.9",
       "evidence_status": "supported",
       "price": "4.000",
       "gasto_por_coding": "0.051",
-      "eficiencia": "58.800"
+      "eficiencia": "58.900"
     },
     {
       "rank": 5,
@@ -80,11 +80,11 @@
       "model": "DeepSeek V4 Pro",
       "creator": "DeepSeek",
       "model_id": "deepseek-v4-pro",
-      "coding_index": "57.8",
+      "coding_index": "57.6",
       "evidence_status": "supported",
       "price": "5.280",
-      "gasto_por_coding": "0.091",
-      "eficiencia": "31.400"
+      "gasto_por_coding": "0.092",
+      "eficiencia": "31.200"
     },
     {
       "rank": 8,
@@ -113,11 +113,11 @@
       "model": "Claude Sonnet 5",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-5",
-      "coding_index": "61.9",
+      "coding_index": "61.8",
       "evidence_status": "supported",
       "price": "12.000",
       "gasto_por_coding": "0.194",
-      "eficiencia": "1.900"
+      "eficiencia": "1.800"
     },
     {
       "rank": 11,
@@ -135,11 +135,11 @@
       "model": "Claude Sonnet 4.6",
       "creator": "Anthropic",
       "model_id": "claude-sonnet-4-6",
-      "coding_index": "52.3",
+      "coding_index": "52.2",
       "evidence_status": "supported",
       "price": "18.000",
-      "gasto_por_coding": "0.344",
-      "eficiencia": "-37.700"
+      "gasto_por_coding": "0.345",
+      "eficiencia": "-37.800"
     },
     {
       "rank": 13,
@@ -157,11 +157,11 @@
       "model": "Claude Opus 4.8",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-8",
-      "coding_index": "69.1",
+      "coding_index": "69.0",
       "evidence_status": "supported",
       "price": "30.000",
-      "gasto_por_coding": "0.434",
-      "eficiencia": "-80.900"
+      "gasto_por_coding": "0.435",
+      "eficiencia": "-81.000"
     },
     {
       "rank": 15,
@@ -201,22 +201,22 @@
       "model": "Claude Opus 4.5",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-5",
-      "coding_index": "52.9",
+      "coding_index": "52.8",
       "evidence_status": "supported",
       "price": "30.000",
-      "gasto_por_coding": "0.567",
-      "eficiencia": "-97.100"
+      "gasto_por_coding": "0.568",
+      "eficiencia": "-97.200"
     },
     {
       "rank": 19,
       "model": "Claude Opus 4.5 Thinking",
       "creator": "Anthropic",
       "model_id": "claude-opus-4-5-thinking",
-      "coding_index": "52.9",
+      "coding_index": "52.8",
       "evidence_status": "supported",
       "price": "30.000",
-      "gasto_por_coding": "0.567",
-      "eficiencia": "-97.100"
+      "gasto_por_coding": "0.568",
+      "eficiencia": "-97.200"
     },
     {
       "rank": 20,
