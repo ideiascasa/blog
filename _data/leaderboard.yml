@@ -1,9 +1,9 @@
-updated_at: America/Sao Paulo - 25/12/2026 16:35
+updated_at: America/Sao Paulo - 28/12/2026 16:05
 source: benchlm
 task_type: coding
 min_coding_index: 40.0
 points_per_dollar: 5
-as_of: '2026-12-25'
+as_of: '2026-12-28'
 methodology_version: bench-align-v6.0-2026-11-19
 citation: Data from BenchLM.ai (benchlm.ai/coding), CC BY-NC 4.0.
 source_url: https://benchlm.ai/coding
@@ -12,128 +12,128 @@ items:
   model: DeepSeek V4.1 Flash 1214
   creator: DeepSeek
   model_id: deepseek-v4-1-flash-1214
-  coding_index: '85.8'
+  coding_index: '86.2'
   evidence_status: estimated
   price: '1.500'
   gasto_por_coding: '0.017'
-  eficiencia: '78.300'
+  eficiencia: '78.700'
 - rank: 2
   model: MiniMax M3.1 Flash
   creator: MiniMax
   model_id: minimax-m3-1-flash
-  coding_index: '77.8'
+  coding_index: '78.0'
   evidence_status: estimated
   price: '0.750'
   gasto_por_coding: '0.010'
-  eficiencia: '74.050'
+  eficiencia: '74.250'
 - rank: 3
   model: DeepSeek V4.1 Flash 1017
   creator: DeepSeek
   model_id: deepseek-v4-1-flash-1017
-  coding_index: '78.4'
+  coding_index: '78.7'
   evidence_status: supported
   price: '1.500'
   gasto_por_coding: '0.019'
-  eficiencia: '70.900'
+  eficiencia: '71.200'
 - rank: 4
   model: Muse Ember 1.1
   creator: Meta
   model_id: muse-ember-1-1
-  coding_index: '68.4'
+  coding_index: '68.7'
   evidence_status: estimated
   price: '0.420'
   gasto_por_coding: '0.006'
-  eficiencia: '66.300'
+  eficiencia: '66.600'
 - rank: 5
   model: MiMo-V2.6-Flash
   creator: Xiaomi
   model_id: mimo-v2-6-flash
-  coding_index: '66.5'
+  coding_index: '66.6'
   evidence_status: estimated
   price: '0.420'
   gasto_por_coding: '0.006'
-  eficiencia: '64.400'
+  eficiencia: '64.500'
 - rank: 6
   model: Inkling 2 Small
   creator: Thinking Machines Lab
   model_id: inkling-2-small
-  coding_index: '70.5'
+  coding_index: '70.6'
   evidence_status: estimated
   price: '1.300'
   gasto_por_coding: '0.018'
-  eficiencia: '64.000'
+  eficiencia: '64.100'
 - rank: 7
   model: Claude Haiku 5.5
   creator: Anthropic
   model_id: claude-haiku-5-5
-  coding_index: '66.7'
+  coding_index: '66.8'
   evidence_status: supported
   price: '0.600'
   gasto_por_coding: '0.009'
-  eficiencia: '63.700'
+  eficiencia: '63.800'
 - rank: 8
   model: MiMo-V2.6-Pro
   creator: Xiaomi
   model_id: mimo-v2-6-pro
-  coding_index: '66.7'
+  coding_index: '66.8'
   evidence_status: supported
   price: '1.305'
   gasto_por_coding: '0.020'
-  eficiencia: '60.175'
+  eficiencia: '60.275'
 - rank: 9
   model: GPT-6 Luna
   creator: OpenAI
   model_id: gpt-6-luna
-  coding_index: '62.2'
+  coding_index: '62.3'
   evidence_status: supported
   price: '0.600'
   gasto_por_coding: '0.010'
-  eficiencia: '59.200'
+  eficiencia: '59.300'
 - rank: 10
   model: Amazon Ergo
   creator: Amazon
   model_id: amazon-ergo
-  coding_index: '78.7'
+  coding_index: '78.9'
   evidence_status: supported
   price: '4.000'
   gasto_por_coding: '0.051'
-  eficiencia: '58.700'
+  eficiencia: '58.900'
 - rank: 11
   model: Step 5
   creator: StepFun
   model_id: step-5
-  coding_index: '76.1'
+  coding_index: '76.3'
   evidence_status: estimated
   price: '3.700'
-  gasto_por_coding: '0.049'
-  eficiencia: '57.600'
+  gasto_por_coding: '0.048'
+  eficiencia: '57.800'
 - rank: 12
   model: GPT-5.6 Luna
   creator: OpenAI
   model_id: gpt-5-6-luna
-  coding_index: '61.9'
+  coding_index: '62.0'
   evidence_status: supported
   price: '1.400'
   gasto_por_coding: '0.023'
-  eficiencia: '54.900'
+  eficiencia: '55.000'
 - rank: 13
   model: MiniMax M4
   creator: MiniMax
   model_id: minimax-m4
-  coding_index: '72.7'
+  coding_index: '72.9'
   evidence_status: estimated
   price: '3.900'
-  gasto_por_coding: '0.054'
-  eficiencia: '53.200'
+  gasto_por_coding: '0.053'
+  eficiencia: '53.400'
 - rank: 14
   model: GPT-6.1 Terra
   creator: OpenAI
   model_id: gpt-6-1-terra
-  coding_index: '80.4'
+  coding_index: '80.7'
   evidence_status: supported
   price: '6.000'
-  gasto_por_coding: '0.075'
-  eficiencia: '50.400'
+  gasto_por_coding: '0.074'
+  eficiencia: '50.700'
 - rank: 15
   model: Inkling 2 Mini
   creator: Thinking Machines Lab
@@ -147,11 +147,11 @@ items:
   model: Step 5 Preview
   creator: StepFun
   model_id: step-5-preview
-  coding_index: '68.3'
+  coding_index: '68.4'
   evidence_status: estimated
   price: '3.700'
   gasto_por_coding: '0.054'
-  eficiencia: '49.800'
+  eficiencia: '49.900'
 - rank: 17
   model: Mistral Large 4
   creator: Mistral
@@ -165,111 +165,102 @@ items:
   model: Laguna S 2.1
   creator: Poolside
   model_id: laguna-s-2-1
-  coding_index: '48.2'
+  coding_index: '48.0'
   evidence_status: estimated
   price: '0.300'
   gasto_por_coding: '0.006'
-  eficiencia: '46.700'
+  eficiencia: '46.500'
 - rank: 19
   model: Qwen4 Max
   creator: Alibaba
   model_id: qwen4-max
-  coding_index: '74.4'
+  coding_index: '74.6'
   evidence_status: supported
   price: '6.000'
-  gasto_por_coding: '0.081'
-  eficiencia: '44.400'
+  gasto_por_coding: '0.080'
+  eficiencia: '44.600'
 - rank: 20
   model: MiniMax M3
   creator: MiniMax
   model_id: minimax-m3
-  coding_index: '51.7'
+  coding_index: '51.5'
   evidence_status: estimated
   price: '1.500'
   gasto_por_coding: '0.029'
-  eficiencia: '44.200'
+  eficiencia: '44.000'
 - rank: 21
   model: Step 3.5 Flash
   creator: StepFun
   model_id: step-3-5-flash
-  coding_index: '45.5'
+  coding_index: '45.2'
   evidence_status: estimated
   price: '0.400'
   gasto_por_coding: '0.009'
-  eficiencia: '43.500'
+  eficiencia: '43.200'
 - rank: 22
   model: Gemini 3.8 Flash
   creator: Google
   model_id: gemini-3-8-flash
-  coding_index: '65.0'
+  coding_index: '65.2'
   evidence_status: supported
   price: '4.500'
   gasto_por_coding: '0.069'
-  eficiencia: '42.500'
+  eficiencia: '42.700'
 - rank: 23
   model: Gemini 3.7 Flash
   creator: Google
   model_id: gemini-3-7-flash
-  coding_index: '64.8'
+  coding_index: '64.9'
   evidence_status: supported
   price: '4.500'
   gasto_por_coding: '0.069'
-  eficiencia: '42.300'
+  eficiencia: '42.400'
 - rank: 24
-  model: Inkling-Small
-  creator: Thinking Machines Lab
-  model_id: inkling-small
-  coding_index: '49.9'
-  evidence_status: estimated
-  price: '2.020'
-  gasto_por_coding: '0.040'
-  eficiencia: '39.800'
-- rank: 25
   model: MiniMax M2.7
   creator: MiniMax
   model_id: minimax-m2-7
-  coding_index: '47.2'
+  coding_index: '47.1'
   evidence_status: supported
   price: '1.500'
   gasto_por_coding: '0.032'
-  eficiencia: '39.700'
-- rank: 26
-  model: Step 3.7 Flash
-  creator: StepFun
-  model_id: step-3-7-flash
-  coding_index: '45.7'
+  eficiencia: '39.600'
+- rank: 25
+  model: Inkling-Small
+  creator: Thinking Machines Lab
+  model_id: inkling-small
+  coding_index: '49.7'
   evidence_status: estimated
-  price: '1.350'
-  gasto_por_coding: '0.030'
-  eficiencia: '38.950'
-- rank: 27
+  price: '2.020'
+  gasto_por_coding: '0.041'
+  eficiencia: '39.600'
+- rank: 26
   model: GLM-5.4
   creator: Z.AI
   model_id: glm-5-4
-  coding_index: '67.7'
+  coding_index: '67.8'
   evidence_status: supported
   price: '5.800'
   gasto_por_coding: '0.086'
-  eficiencia: '38.700'
+  eficiencia: '38.800'
+- rank: 27
+  model: Step 3.7 Flash
+  creator: StepFun
+  model_id: step-3-7-flash
+  coding_index: '45.4'
+  evidence_status: estimated
+  price: '1.350'
+  gasto_por_coding: '0.030'
+  eficiencia: '38.650'
 - rank: 28
   model: Gemini Helium
   creator: Google
   model_id: gemini-helium
-  coding_index: '82.5'
+  coding_index: '82.9'
   evidence_status: supported
   price: '9.000'
   gasto_por_coding: '0.109'
-  eficiencia: '37.500'
+  eficiencia: '37.900'
 - rank: 29
-  model: GPT-5.4 nano
-  creator: OpenAI
-  model_id: gpt-5-4-nano
-  coding_index: '43.0'
-  evidence_status: supported
-  price: '1.450'
-  gasto_por_coding: '0.034'
-  eficiencia: '35.750'
-- rank: 30
   model: Gemini 3.6 Flash
   creator: Google
   model_id: gemini-3-6-flash
@@ -278,6 +269,15 @@ items:
   price: '4.500'
   gasto_por_coding: '0.078'
   eficiencia: '35.400'
+- rank: 30
+  model: GPT-5.4 nano
+  creator: OpenAI
+  model_id: gpt-5-4-nano
+  coding_index: '42.6'
+  evidence_status: supported
+  price: '1.450'
+  gasto_por_coding: '0.034'
+  eficiencia: '35.350'
 - rank: 31
   model: Composer 2.5
   creator: Cursor
@@ -300,21 +300,12 @@ items:
   model: Gemini 3 Flash
   creator: Google
   model_id: gemini-3-flash
-  coding_index: '49.9'
+  coding_index: '49.7'
   evidence_status: supported
   price: '3.500'
   gasto_por_coding: '0.070'
-  eficiencia: '32.400'
+  eficiencia: '32.200'
 - rank: 34
-  model: GPT-5 mini
-  creator: OpenAI
-  model_id: gpt-5-mini
-  coding_index: '43.4'
-  evidence_status: supported
-  price: '2.250'
-  gasto_por_coding: '0.052'
-  eficiencia: '32.150'
-- rank: 35
   model: Gemini 3.5 Flash-Lite
   creator: Google
   model_id: gemini-3-5-flash-lite
@@ -323,7 +314,7 @@ items:
   price: '2.800'
   gasto_por_coding: '0.061'
   eficiencia: '32.000'
-- rank: 36
+- rank: 35
   model: Gemini 3.1 Flash-Lite
   creator: Google
   model_id: gemini-3-1-flash-lite
@@ -332,78 +323,87 @@ items:
   price: '1.750'
   gasto_por_coding: '0.043'
   eficiencia: '31.950'
+- rank: 36
+  model: GPT-5 mini
+  creator: OpenAI
+  model_id: gpt-5-mini
+  coding_index: '43.1'
+  evidence_status: supported
+  price: '2.250'
+  gasto_por_coding: '0.052'
+  eficiencia: '31.850'
 - rank: 37
-  model: DeepSeek V4 Pro
-  creator: DeepSeek
-  model_id: deepseek-v4-pro
-  coding_index: '57.8'
-  evidence_status: supported
-  price: '5.280'
-  gasto_por_coding: '0.091'
-  eficiencia: '31.400'
-- rank: 38
-  model: GLM-5.2
-  creator: Z.AI
-  model_id: glm-5-2
-  coding_index: '60.4'
-  evidence_status: supported
-  price: '5.800'
-  gasto_por_coding: '0.096'
-  eficiencia: '31.400'
-- rank: 39
   model: Gemini 4 Hydrogen
   creator: Google
   model_id: gemini-4-hydrogen
-  coding_index: '76.3'
+  coding_index: '76.6'
   evidence_status: supported
   price: '9.000'
-  gasto_por_coding: '0.118'
+  gasto_por_coding: '0.117'
+  eficiencia: '31.600'
+- rank: 38
+  model: DeepSeek V4 Pro
+  creator: DeepSeek
+  model_id: deepseek-v4-pro
+  coding_index: '57.7'
+  evidence_status: supported
+  price: '5.280'
+  gasto_por_coding: '0.092'
+  eficiencia: '31.300'
+- rank: 39
+  model: GLM-5.2
+  creator: Z.AI
+  model_id: glm-5-2
+  coding_index: '60.3'
+  evidence_status: supported
+  price: '5.800'
+  gasto_por_coding: '0.096'
   eficiencia: '31.300'
 - rank: 40
   model: Muse Spark 1.2
   creator: Meta
   model_id: muse-spark-1-2
-  coding_index: '58.2'
+  coding_index: '58.1'
   evidence_status: supported
   price: '5.500'
   gasto_por_coding: '0.095'
-  eficiencia: '30.700'
+  eficiencia: '30.600'
 - rank: 41
-  model: Grok 4.20
-  creator: xAI
-  model_id: grok-4-20
-  coding_index: '47.1'
-  evidence_status: estimated
-  price: '3.750'
-  gasto_por_coding: '0.080'
-  eficiencia: '28.350'
-- rank: 42
   model: Kimi K2.6
   creator: Moonshot AI
   model_id: kimi-k2-6
-  coding_index: '53.1'
+  coding_index: '53.0'
   evidence_status: supported
   price: '4.950'
   gasto_por_coding: '0.093'
-  eficiencia: '28.350'
+  eficiencia: '28.250'
+- rank: 42
+  model: Grok 4.20
+  creator: xAI
+  model_id: grok-4-20
+  coding_index: '46.8'
+  evidence_status: estimated
+  price: '3.750'
+  gasto_por_coding: '0.080'
+  eficiencia: '28.050'
 - rank: 43
   model: Grok 4.6
   creator: xAI
   model_id: grok-4-6
-  coding_index: '67.3'
+  coding_index: '67.4'
   evidence_status: supported
   price: '8.000'
   gasto_por_coding: '0.119'
-  eficiencia: '27.300'
+  eficiencia: '27.400'
 - rank: 44
   model: Gemini 2.5 Flash
   creator: Google
   model_id: gemini-2-5-flash
-  coding_index: '41.2'
+  coding_index: '40.7'
   evidence_status: supported
   price: '2.800'
-  gasto_por_coding: '0.068'
-  eficiencia: '27.200'
+  gasto_por_coding: '0.069'
+  eficiencia: '26.700'
 - rank: 45
   model: DeepSeek-R1
   creator: DeepSeek
@@ -417,102 +417,93 @@ items:
   model: Claude Sonnet 5.5
   creator: Anthropic
   model_id: claude-sonnet-5-5
-  coding_index: '85.9'
+  coding_index: '86.2'
   evidence_status: supported
   price: '12.000'
-  gasto_por_coding: '0.140'
-  eficiencia: '25.900'
+  gasto_por_coding: '0.139'
+  eficiencia: '26.200'
 - rank: 47
   model: GPT-5.4 mini
   creator: OpenAI
   model_id: gpt-5-4-mini
-  coding_index: '51.2'
+  coding_index: '51.0'
   evidence_status: supported
   price: '5.250'
   gasto_por_coding: '0.103'
-  eficiencia: '24.950'
+  eficiencia: '24.750'
 - rank: 48
   model: GLM-5
   creator: Z.AI
   model_id: glm-5
-  coding_index: '45.3'
+  coding_index: '45.0'
   evidence_status: supported
   price: '4.200'
   gasto_por_coding: '0.093'
-  eficiencia: '24.300'
+  eficiencia: '24.000'
 - rank: 49
   model: Kimi K2.7 Code
   creator: Moonshot AI
   model_id: kimi-k2-7-code
-  coding_index: '49.0'
+  coding_index: '48.7'
   evidence_status: supported
   price: '4.950'
-  gasto_por_coding: '0.101'
-  eficiencia: '24.250'
+  gasto_por_coding: '0.102'
+  eficiencia: '23.950'
 - rank: 50
   model: Grok 4.3
   creator: xAI
   model_id: grok-4-3
-  coding_index: '42.9'
+  coding_index: '42.6'
   evidence_status: supported
   price: '3.750'
-  gasto_por_coding: '0.087'
-  eficiencia: '24.150'
+  gasto_por_coding: '0.088'
+  eficiencia: '23.850'
 - rank: 51
   model: Kimi K2.5
   creator: Moonshot AI
   model_id: kimi-k2-5
-  coding_index: '42.0'
+  coding_index: '41.8'
   evidence_status: supported
   price: '3.600'
   gasto_por_coding: '0.086'
-  eficiencia: '24.000'
+  eficiencia: '23.800'
 - rank: 52
   model: GLM-5.1
   creator: Z.AI
   model_id: glm-5-1
-  coding_index: '51.3'
+  coding_index: '51.1'
   evidence_status: supported
   price: '5.800'
-  gasto_por_coding: '0.113'
-  eficiencia: '22.300'
+  gasto_por_coding: '0.114'
+  eficiencia: '22.100'
 - rank: 53
   model: GPT-6.2 Sol
   creator: OpenAI
   model_id: gpt-6-2-sol
-  coding_index: '81.6'
+  coding_index: '81.9'
   evidence_status: supported
   price: '12.000'
   gasto_por_coding: '0.147'
-  eficiencia: '21.600'
+  eficiencia: '21.900'
 - rank: 54
   model: GPT-6.1 Sol
   creator: OpenAI
   model_id: gpt-6-1-sol
-  coding_index: '80.6'
+  coding_index: '80.9'
   evidence_status: supported
   price: '12.000'
-  gasto_por_coding: '0.149'
-  eficiencia: '20.600'
+  gasto_por_coding: '0.148'
+  eficiencia: '20.900'
 - rank: 55
   model: Grok 4.5
   creator: xAI
   model_id: grok-4-5
-  coding_index: '60.4'
+  coding_index: '60.5'
   evidence_status: supported
   price: '8.000'
   gasto_por_coding: '0.132'
-  eficiencia: '20.400'
+  eficiencia: '20.500'
 - rank: 56
-  model: Qwen3.5 397B
-  creator: Alibaba
-  model_id: qwen3-5-397b
-  coding_index: '40.1'
-  evidence_status: estimated
-  price: '4.200'
-  gasto_por_coding: '0.105'
-  eficiencia: '19.100'
-- rank: 57
   model: o3-mini
   creator: OpenAI
   model_id: o3-mini
@@ -521,34 +512,34 @@ items:
   price: '5.500'
   gasto_por_coding: '0.118'
   eficiencia: '19.100'
-- rank: 58
+- rank: 57
   model: GPT-6 Sol
   creator: OpenAI
   model_id: gpt-6-sol
-  coding_index: '74.8'
+  coding_index: '75.0'
   evidence_status: supported
   price: '12.000'
   gasto_por_coding: '0.160'
-  eficiencia: '14.800'
-- rank: 59
+  eficiencia: '15.000'
+- rank: 58
   model: Kimi K3.1 Pro
   creator: Moonshot AI
   model_id: kimi-k3-1-pro
-  coding_index: '74.4'
+  coding_index: '74.6'
   evidence_status: supported
   price: '12.000'
   gasto_por_coding: '0.161'
-  eficiencia: '14.400'
-- rank: 60
+  eficiencia: '14.600'
+- rank: 59
   model: Inkling
   creator: Thinking Machines Lab
   model_id: inkling
-  coding_index: '41.8'
+  coding_index: '41.7'
   evidence_status: supported
   price: '6.550'
   gasto_por_coding: '0.157'
-  eficiencia: '9.050'
-- rank: 61
+  eficiencia: '8.950'
+- rank: 60
   model: Gemini 3.5 Flash
   creator: Google
   model_id: gemini-3-5-flash
@@ -557,16 +548,16 @@ items:
   price: '10.500'
   gasto_por_coding: '0.190'
   eficiencia: '2.900'
-- rank: 62
+- rank: 61
   model: Gemini 4 Neon
   creator: Google
   model_id: gemini-4-neon
-  coding_index: '92.6'
+  coding_index: '92.8'
   evidence_status: supported
   price: '18.000'
   gasto_por_coding: '0.194'
-  eficiencia: '2.600'
-- rank: 63
+  eficiencia: '2.800'
+- rank: 62
   model: Claude Sonnet 5
   creator: Anthropic
   model_id: claude-sonnet-5
@@ -575,61 +566,61 @@ items:
   price: '12.000'
   gasto_por_coding: '0.194'
   eficiencia: '1.800'
-- rank: 64
+- rank: 63
   model: o3
   creator: OpenAI
   model_id: o3
-  coding_index: '51.6'
+  coding_index: '51.7'
   evidence_status: supported
   price: '10.000'
-  gasto_por_coding: '0.194'
-  eficiencia: '1.600'
-- rank: 65
+  gasto_por_coding: '0.193'
+  eficiencia: '1.700'
+- rank: 64
   model: GPT-5.6 Terra
   creator: OpenAI
   model_id: gpt-5-6-terra
-  coding_index: '69.9'
+  coding_index: '70.0'
   evidence_status: supported
   price: '14.000'
   gasto_por_coding: '0.200'
-  eficiencia: '-0.100'
-- rank: 66
+  eficiencia: '0.000'
+- rank: 65
   model: Mistral Medium 3.5 128B
   creator: Mistral
   model_id: mistral-medium-3-5-128b
-  coding_index: '41.7'
+  coding_index: '41.4'
   evidence_status: estimated
   price: '9.000'
-  gasto_por_coding: '0.216'
-  eficiencia: '-3.300'
-- rank: 67
+  gasto_por_coding: '0.217'
+  eficiencia: '-3.600'
+- rank: 66
   model: GPT-5
   creator: OpenAI
   model_id: gpt-5
-  coding_index: '50.6'
+  coding_index: '50.3'
   evidence_status: supported
   price: '11.250'
-  gasto_por_coding: '0.222'
-  eficiencia: '-5.650'
-- rank: 68
+  gasto_por_coding: '0.224'
+  eficiencia: '-5.950'
+- rank: 67
   model: GPT-5.1
   creator: OpenAI
   model_id: gpt-5-1
-  coding_index: '50.5'
+  coding_index: '50.1'
   evidence_status: supported
   price: '11.250'
-  gasto_por_coding: '0.223'
-  eficiencia: '-5.750'
-- rank: 69
+  gasto_por_coding: '0.225'
+  eficiencia: '-6.150'
+- rank: 68
   model: GPT-5.1-Codex-Max
   creator: OpenAI
   model_id: gpt-5-1-codex-max
-  coding_index: '47.2'
+  coding_index: '47.0'
   evidence_status: supported
   price: '11.250'
-  gasto_por_coding: '0.238'
-  eficiencia: '-9.050'
-- rank: 70
+  gasto_por_coding: '0.239'
+  eficiencia: '-9.250'
+- rank: 69
   model: Gemini 3 Pro
   creator: Google
   model_id: gemini-3-pro
@@ -638,16 +629,16 @@ items:
   price: '14.000'
   gasto_por_coding: '0.232'
   eficiencia: '-9.600'
-- rank: 71
+- rank: 70
   model: Gemini 2.5 Pro
   creator: Google
   model_id: gemini-2-5-pro
-  coding_index: '43.5'
+  coding_index: '43.2'
   evidence_status: supported
   price: '11.250'
-  gasto_por_coding: '0.259'
-  eficiencia: '-12.750'
-- rank: 72
+  gasto_por_coding: '0.260'
+  eficiencia: '-13.050'
+- rank: 71
   model: Gemini 3.1 Pro
   creator: Google
   model_id: gemini-3-1-pro
@@ -656,34 +647,34 @@ items:
   price: '14.000'
   gasto_por_coding: '0.248'
   eficiencia: '-13.600'
-- rank: 73
+- rank: 72
   model: GPT-5.3 Codex
   creator: OpenAI
   model_id: gpt-5-3-codex
-  coding_index: '59.8'
+  coding_index: '59.7'
   evidence_status: supported
   price: '15.750'
-  gasto_por_coding: '0.263'
-  eficiencia: '-18.950'
-- rank: 74
+  gasto_por_coding: '0.264'
+  eficiencia: '-19.050'
+- rank: 73
   model: GPT-5.2
   creator: OpenAI
   model_id: gpt-5-2
-  coding_index: '57.7'
+  coding_index: '57.6'
   evidence_status: supported
   price: '15.750'
   gasto_por_coding: '0.273'
-  eficiencia: '-21.050'
-- rank: 75
+  eficiencia: '-21.150'
+- rank: 74
   model: Kimi K3
   creator: Moonshot AI
   model_id: kimi-k3
-  coding_index: '64.6'
+  coding_index: '64.7'
   evidence_status: supported
   price: '18.000'
-  gasto_por_coding: '0.279'
-  eficiencia: '-25.400'
-- rank: 76
+  gasto_por_coding: '0.278'
+  eficiencia: '-25.300'
+- rank: 75
   model: GPT-5.4
   creator: OpenAI
   model_id: gpt-5-4
@@ -692,97 +683,97 @@ items:
   price: '17.500'
   gasto_por_coding: '0.290'
   eficiencia: '-27.100'
-- rank: 77
+- rank: 76
   model: Gemini 4 Carbon
   creator: Google
   model_id: gemini-4-carbon
-  coding_index: '92.1'
+  coding_index: '92.3'
   evidence_status: supported
   price: '24.000'
-  gasto_por_coding: '0.261'
-  eficiencia: '-27.900'
-- rank: 78
+  gasto_por_coding: '0.260'
+  eficiencia: '-27.700'
+- rank: 77
   model: Claude Opus 5.5
   creator: Anthropic
   model_id: claude-opus-5-5
-  coding_index: '87.6'
+  coding_index: '88.0'
   evidence_status: supported
   price: '24.000'
-  gasto_por_coding: '0.274'
-  eficiencia: '-32.400'
-- rank: 79
+  gasto_por_coding: '0.273'
+  eficiencia: '-32.000'
+- rank: 78
   model: GPT-5.2-Codex
   creator: OpenAI
   model_id: gpt-5-2-codex
-  coding_index: '43.6'
+  coding_index: '43.5'
   evidence_status: supported
   price: '15.750'
-  gasto_por_coding: '0.361'
-  eficiencia: '-35.150'
-- rank: 80
+  gasto_por_coding: '0.362'
+  eficiencia: '-35.250'
+- rank: 79
   model: Claude Sonnet 4.6
   creator: Anthropic
   model_id: claude-sonnet-4-6
-  coding_index: '51.9'
+  coding_index: '51.7'
   evidence_status: supported
   price: '18.000'
-  gasto_por_coding: '0.347'
-  eficiencia: '-38.100'
-- rank: 81
+  gasto_por_coding: '0.348'
+  eficiencia: '-38.300'
+- rank: 80
   model: Gemini 4 Argon
   creator: Google
   model_id: gemini-4-argon
-  coding_index: '79.1'
+  coding_index: '79.4'
   evidence_status: supported
   price: '24.000'
-  gasto_por_coding: '0.303'
-  eficiencia: '-40.900'
-- rank: 82
+  gasto_por_coding: '0.302'
+  eficiencia: '-40.600'
+- rank: 81
   model: Claude Sonnet 4.5
   creator: Anthropic
   model_id: claude-sonnet-4-5
-  coding_index: '46.9'
+  coding_index: '46.4'
   evidence_status: supported
   price: '18.000'
-  gasto_por_coding: '0.384'
-  eficiencia: '-43.100'
-- rank: 83
+  gasto_por_coding: '0.388'
+  eficiencia: '-43.600'
+- rank: 82
   model: Muse Wonder
   creator: Meta
   model_id: muse-wonder
-  coding_index: '73.7'
+  coding_index: '73.9'
   evidence_status: supported
   price: '24.000'
-  gasto_por_coding: '0.326'
-  eficiencia: '-46.300'
-- rank: 84
+  gasto_por_coding: '0.325'
+  eficiencia: '-46.100'
+- rank: 83
   model: Claude 4 Sonnet
   creator: Anthropic
   model_id: claude-4-sonnet
-  coding_index: '42.5'
+  coding_index: '42.2'
   evidence_status: estimated
   price: '18.000'
-  gasto_por_coding: '0.424'
-  eficiencia: '-47.500'
-- rank: 85
+  gasto_por_coding: '0.427'
+  eficiencia: '-47.800'
+- rank: 84
   model: Claude Opus 5
   creator: Anthropic
   model_id: claude-opus-5
-  coding_index: '76.1'
+  coding_index: '76.4'
   evidence_status: supported
   price: '30.000'
-  gasto_por_coding: '0.394'
-  eficiencia: '-73.900'
-- rank: 86
+  gasto_por_coding: '0.393'
+  eficiencia: '-73.600'
+- rank: 85
   model: Claude Opus 4.8
   creator: Anthropic
   model_id: claude-opus-4-8
-  coding_index: '68.9'
+  coding_index: '69.0'
   evidence_status: supported
   price: '30.000'
   gasto_por_coding: '0.435'
-  eficiencia: '-81.100'
-- rank: 87
+  eficiencia: '-81.000'
+- rank: 86
   model: Claude Opus 4.7
   creator: Anthropic
   model_id: claude-opus-4-7
@@ -791,34 +782,34 @@ items:
   price: '30.000'
   gasto_por_coding: '0.461'
   eficiencia: '-84.900'
-- rank: 88
+- rank: 87
   model: Claude Opus 4.6
   creator: Anthropic
   model_id: claude-opus-4-6
-  coding_index: '59.3'
+  coding_index: '59.2'
   evidence_status: supported
   price: '30.000'
-  gasto_por_coding: '0.506'
-  eficiencia: '-90.700'
-- rank: 89
+  gasto_por_coding: '0.507'
+  eficiencia: '-90.800'
+- rank: 88
   model: Claude Opus 4.5
   creator: Anthropic
   model_id: claude-opus-4-5
-  coding_index: '53.3'
+  coding_index: '53.1'
   evidence_status: supported
   price: '30.000'
-  gasto_por_coding: '0.563'
-  eficiencia: '-96.700'
-- rank: 90
+  gasto_por_coding: '0.565'
+  eficiencia: '-96.900'
+- rank: 89
   model: GPT-5.6 Sol
   creator: OpenAI
   model_id: gpt-5-6-sol
-  coding_index: '74.5'
+  coding_index: '74.7'
   evidence_status: supported
   price: '35.000'
-  gasto_por_coding: '0.470'
-  eficiencia: '-100.500'
-- rank: 91
+  gasto_por_coding: '0.469'
+  eficiencia: '-100.300'
+- rank: 90
   model: GPT-5.5
   creator: OpenAI
   model_id: gpt-5-5
@@ -827,7 +818,7 @@ items:
   price: '35.000'
   gasto_por_coding: '0.540'
   eficiencia: '-110.200'
-- rank: 92
+- rank: 91
   model: GPT-6.3 Astra
   creator: OpenAI
   model_id: gpt-6-3-astra
@@ -836,75 +827,75 @@ items:
   price: '48.000'
   gasto_por_coding: '0.498'
   eficiencia: '-143.700'
-- rank: 93
+- rank: 92
   model: Claude Fable 5.2
   creator: Anthropic
   model_id: claude-fable-5-2
-  coding_index: '92.1'
+  coding_index: '92.3'
   evidence_status: supported
   price: '48.000'
-  gasto_por_coding: '0.521'
-  eficiencia: '-147.900'
-- rank: 94
+  gasto_por_coding: '0.520'
+  eficiencia: '-147.700'
+- rank: 93
   model: GPT-6.2 Astra
   creator: OpenAI
   model_id: gpt-6-2-astra
-  coding_index: '88.9'
+  coding_index: '89.2'
   evidence_status: supported
   price: '48.000'
-  gasto_por_coding: '0.540'
-  eficiencia: '-151.100'
-- rank: 95
+  gasto_por_coding: '0.538'
+  eficiencia: '-150.800'
+- rank: 94
   model: GPT-6 Astra
   creator: OpenAI
   model_id: gpt-6-astra
-  coding_index: '82.2'
+  coding_index: '82.5'
   evidence_status: supported
   price: '60.000'
-  gasto_por_coding: '0.730'
-  eficiencia: '-217.800'
-- rank: 96
+  gasto_por_coding: '0.727'
+  eficiencia: '-217.500'
+- rank: 95
   model: Claude Fable 5.1
   creator: Anthropic
   model_id: claude-fable-5-1
-  coding_index: '80.7'
+  coding_index: '81.0'
   evidence_status: supported
   price: '60.000'
-  gasto_por_coding: '0.743'
-  eficiencia: '-219.300'
-- rank: 97
+  gasto_por_coding: '0.741'
+  eficiencia: '-219.000'
+- rank: 96
   model: Claude Fable 5
   creator: Anthropic
   model_id: claude-fable-5
-  coding_index: '77.4'
+  coding_index: '77.6'
   evidence_status: supported
   price: '60.000'
-  gasto_por_coding: '0.775'
-  eficiencia: '-222.600'
-- rank: 98
+  gasto_por_coding: '0.773'
+  eficiencia: '-222.400'
+- rank: 97
   model: o1
   creator: OpenAI
   model_id: o1
-  coding_index: '44.0'
+  coding_index: '43.9'
   evidence_status: supported
   price: '75.000'
-  gasto_por_coding: '1.705'
-  eficiencia: '-331.000'
-- rank: 99
+  gasto_por_coding: '1.708'
+  eficiencia: '-331.100'
+- rank: 98
   model: o1-preview
   creator: OpenAI
   model_id: o1-preview
-  coding_index: '43.8'
+  coding_index: '43.6'
   evidence_status: estimated
   price: '75.000'
-  gasto_por_coding: '1.712'
-  eficiencia: '-331.200'
-- rank: 100
+  gasto_por_coding: '1.720'
+  eficiencia: '-331.400'
+- rank: 99
   model: o3-pro
   creator: OpenAI
   model_id: o3-pro
-  coding_index: '51.5'
+  coding_index: '51.4'
   evidence_status: estimated
   price: '100.000'
-  gasto_por_coding: '1.942'
-  eficiencia: '-448.500'
+  gasto_por_coding: '1.946'
+  eficiencia: '-448.600'
