@@ -47,7 +47,7 @@ Até a data da audiência, não há confirmação pública de projetos de lei vi
 
 > **Fonte original:** [Pallone Announces February 9 Hearing with AI CEOs](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos) — Comitê de Energia e Comércio da Câmara dos EUA (`democrats-energycommerce.house.gov`), 29 de dezembro de 2026; [Musk, Altman, Amodei, Pichai e Zuckerberg vão depor no Congresso dos EUA em 9/2](https://www.infomoney.com.br/mundo/camara-dos-eua-convocara-ceos-de-empresas-de-ia-para-audiencia-em-fevereiro/) — InfoMoney / Reuters, 29 de dezembro de 2026. O link do [Toronto CityNews (AP)](https://toronto.citynews.ca/2026/12/29/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/) retornou erro HTTP 403 e não foi acessado diretamente.
 >
-> **Imagem:** Fachada oeste do Capitólio dos Estados Unidos, por Martin Falbisoner, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG), licenciada sob [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+> **Imagem:** Montagem ilustrativa reunindo Sam Altman, Dario Amodei, Elon Musk, Mark Zuckerberg e Sundar Pichai sobre fundo preto (imagem fornecida para o post).
 
 ---
 
